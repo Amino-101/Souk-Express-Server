@@ -1,11 +1,12 @@
 {
-  "name": "soukexpressserver",
+  "name": "souk-express-server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "REST API for Souk Express, a no code marketplace builder",
+  "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   },
   "author": "",
   "license": "ISC",
